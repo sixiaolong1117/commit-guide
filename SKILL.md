@@ -1,8 +1,6 @@
 ---
 name: commit-guide
-description: >
-  标准化的Git提交流程。使用中文提交信息，遵循约定式提交格式。
-  当用户说"提交代码"、"commit"、"git commit"或需要提交工作时触发。
+description: 标准化的 Git 提交流程。使用中文提交信息，遵循约定式提交格式。当用户表达提交代码需求时自动触发。
 license: MIT
 ---
 
